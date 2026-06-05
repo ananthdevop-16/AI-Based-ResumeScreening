@@ -1,0 +1,345 @@
+
+/* Navbar Background - Deep Professional Navy */
+.custom-navbar {
+  background-color: #0f172a; /* Slate 900 */
+  padding: 1rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Brand Styling */
+.brand-text {
+  font-weight: 800;
+  font-size: 1.4rem;
+  letter-spacing: 2px;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+}
+
+.brand-accent {
+  color: #38bdf8; /* Soft Electric Blue */
+  color:rgba(155, 242, 238, 0.8)!important;
+  font-weight: 300;
+  margin-left: 2px;
+}
+
+/* Nav Links */
+.nav-custom-link {
+  color: #94a3b8 !important; /* Muted Slate */
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.nav-custom-link:hover {
+  color: #38bdf8 !important;
+  color:rgba(155, 242, 238, 0.8)!important;
+  transform: translateY(-2px);
+}
+
+/* The "Get Started" Button */
+.btn-get-started { 
+  background: linear-gradient(135deg, #38bdf8 0%, #1d4ed8 100%);
+  background: linear-gradient(135deg, rgba(183, 204, 203, 0.8)  0%, rgba(46, 255, 245, 0.8) 100%);
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  margin-left: 10px;
+} 
+.btn-get-started {
+  background: linear-gradient(90deg, #38bdf8, #22d3ee); /* Example gradient */
+  border: none;
+  color: white;
+  transition: transform 0.2s;
+  display: flex; /* Ensure it's flex */
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto; /* Keeps it centered if w-100 is removed */
+}
+.btn-get-started:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 15px rgba(56, 189, 248, 0.4);
+}
+/* Make the toggle icon visible and stylish */
+.custom-toggler.navbar-toggler {
+  border: none; /* Remove default border */
+  outline: none;
+}
+
+.custom-toggler .navbar-toggler-icon {
+  /* This ensures the 'hamburger' lines are bright */
+  filter: brightness(0) invert(1); 
+}
+
+/* Optional: Add a slight glow when mobile menu is active */
+.navbar-toggler:focus {
+  box-shadow: 0 0 0 0.25rem rgba(56, 189, 248, 0.25);
+}
+
+/* Ensure the links look good on mobile when expanded */
+@media (max-width: 991px) {
+  .navbar-collapse {
+    background-color: #0f172a; /* Same as navbar bg */
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 10px;
+  }
+  
+  .btn-get-started {
+    margin-left: 0;
+    margin-top: 10px;
+    width: 100%; /* Full width button on mobile */
+  }
+}
+/* Container padding to give it that "airy" feel */
+.home-wrapper {
+  background-color: #ffffff; /* Or #0f172a if you want dark mode */
+  padding: 60px 0;
+  color: #000000;
+}
+
+/* The small underlined text above the title */
+.sub-title {
+  font-size: 1.2rem;
+  font-weight: 400;
+  text-decoration: underline;
+  text-underline-offset: 8px;
+  margin-bottom: 30px;
+  cursor:pointer;   
+  color: #9cafb0;
+  color: #38bdf8;
+  color :rgba(0, 217, 255, 0.8)
+
+}
+
+/* Large, Bold Heading */
+.main-heading {
+  font-size: clamp(1.5rem, 5vw, 4.5rem); /* Responsive font size */
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -2px;
+  color: #38bdf8;
+  color: #2c2d2d;
+}
+
+/* Paragraph styling */
+.description-text {
+  font-size: 1.25rem;
+  line-height: 1.6;
+  color: #444;
+  color: #858b8e;
+  font-weight: 400;
+  /* Adds space on the left only on large screens */
+  padding-left: 20px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+  .description-text {
+    padding-left: 0;
+    font-size: 1.1rem;
+  }
+  .home-wrapper {
+    padding: 40px 0;
+  }
+}
+
+.footer-section {
+  background-color: #0f172a; /* Deep Navy to match Navbar */
+  padding: 80px 0 30px 0;
+  color: #94a3b8; /* Soft slate grey text */
+  margin-top: 50px;
+}
+
+.footer-brand {
+  font-weight: 800;
+  font-size: 1.5rem;
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+
+.footer-desc {
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.footer-heading {
+  color: #ffffff;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 12px;
+}
+
+.footer-links a {
+  color: #94a3b8;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #38bdf8;
+}
+
+/* Social Icons Styling */
+.social-links {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.social-links a {
+  color: #ffffff;
+  font-size: 1.2rem;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.social-links a:hover {
+  color: #38bdf8;
+  transform: translateY(-3px);
+}
+
+/* Newsletter Input */
+.newsletter-box {
+  display: flex;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 5px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.newsletter-input {
+  background: transparent;
+  border: none;
+  color: white;
+  padding: 8px 12px;
+  flex: 1;
+  outline: none;
+}
+
+.newsletter-btn {
+  background: #38bdf8;
+  color: #0f172a;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.footer-divider {
+  border-color: rgba(255, 255, 255, 0.1);
+  margin: 40px 0 20px 0;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  flex-wrap: wrap;
+}
+.upload-page {
+  background-color: #f8fafc; /* Very light slate background */
+  min-height: 90vh;
+}
+
+.upload-card {
+  border-radius: 15px;
+  background: white;
+}
+
+/* Modern Dropzone Styling */
+.upload-dropzone {
+  border: 2px dashed #cbd5e1;
+  border-radius: 12px;
+  padding: 40px 20px;
+  text-align: center;
+  background-color: #f1f5f9;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.upload-dropzone:hover {
+  border-color: #38bdf8;
+  background-color: #e0f2fe;
+}
+
+.file-input {
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.custom-input {
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+/* Table Styling */
+.custom-table thead {
+  background-color: #f8fafc;
+}
+
+.custom-table th {
+  font-weight: 600;
+  color: #64748b;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 1px;
+}
+
+.status-pill {
+  background: #f0fdf4;
+  color: #166534;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+/* Light Badge */
+.bg-success-soft {
+  background-color: #dcfce7;
+}
+/* Progress Bar refinement */
+.progress {
+  background-color: #f1f5f9;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Make the sticky card work nicely with your Navbar */
+.sticky-top {
+  z-index: 10;
+}
+
+/* Style for the 'View PDF' link */
+.btn-link {
+  text-decoration: none;
+  font-weight: 500;
+  transition: opacity 0.2s;
+}
+
+.btn-link:hover {
+  opacity: 0.7;
+  text-decoration: underline;
+}
+
+/* Zebra striping for the table for better readability */
+.custom-table tbody tr:nth-of-type(even) {
+  background-color: #fafafa;
+}
