@@ -1,0 +1,16 @@
+AI
+
+Activate virtual environment
+Move on to the src folder in terminal
+RUN "fastapi run"
+
+Activate venv -> Scripts\activate
+Deactivation -> deactivate
+
+REACT
+
+RUN "npm run dev"
+
+Springboot
+
+Run the "ResumeScreeningApplication" in IntellijIdea
