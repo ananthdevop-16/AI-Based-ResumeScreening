@@ -1,0 +1,327 @@
+Java
+Spring Boot
+Spring Framework
+Spring MVC
+Spring Security
+Spring Data JPA
+Spring Cloud
+Lombok
+Kotlin
+Python
+Django
+React Native
+Figma
+Git
+Flask
+FastAPI
+Node.js
+Express.js
+TypeScript (Backend)
+Go (Golang)
+Rust
+C++
+C#
+.NET Core
+REST API
+gRPC
+SOAP
+GraphQL
+Async Programming
+Multi-threading
+JVM Tuning
+Reactive Programming
+WebSockets
+Serverless Functions
+SQL
+MySQL
+PostgreSQL
+NoSQL
+MongoDB
+Redis
+Cassandra
+Elasticsearch
+Solr
+Vector Databases
+Data Modeling
+Database Indexing
+Database Sharding
+Data Warehousing
+Snowflake
+Google BigQuery
+ETL
+Expo
+Apache Kafka
+RabbitMQ
+Apache Spark
+PySpark
+Hadoop
+Apache Airflow
+Data Pipelines
+dbt (Data Build Tool)
+Stream Processing
+NLP
+PyTorch
+KaliLinux
+Time Series Data
+Data Governance
+Machine Learning (ML)
+Deep Learning (DL)
+Natural Language Processing (NLP)
+Computer Vision (CV)
+Reinforcement Learning (RL)
+Generative AI
+Transformers (BERT, GPT)
+LLMs (Large Language Models)
+TensorFlow
+PyTorch
+Keras
+Scikit-learn
+Pandas
+NumPy
+SciPy
+Matplotlib
+Seaborn
+Jupyter Notebooks/Labs
+Classification
+Regression
+Clustering
+Dimensionality Reduction
+Feature Engineering
+Hyperparameter Tuning
+XGBoost
+LightGBM
+Neural Networks 
+CNN
+RNN
+LSTM
+GANs
+Model Deployment
+Model Monitoring
+Bias Detection
+Fairness Metrics
+Model Interpretability
+Explainable AI (XAI)
+SHAP / LIME
+Statistical Analysis
+A/B Testing
+Bayesian Statistics
+Vector Embeddings
+Vector Search
+RAG 
+Retrieval-Augmented Generation
+AWS
+AWS EC2
+AWS S3
+AWS Lambda
+AWS RDS
+AWS EKS
+AWS ECS
+AWS Fargate
+AWS SageMaker
+AWS CloudFormation
+AWS CloudWatch
+AWS IAM
+Azure
+Azure DevOps
+Azure ML
+GCP
+GCP Compute Engine
+GCP Cloud Run
+GCP BigQuery
+Docker
+Kubernetes
+Helm Charts
+Terraform
+Ansible
+Chef
+Puppet
+CI/CD
+Jenkins
+GitHub Actions
+GitLab CI
+ArgoCD
+GitOps
+Prometheus
+Grafana
+ELK Stack
+Elastic Stack
+Logstash
+Kibana
+Jaeger
+Zipkin
+Microservices Architecture
+Service Mesh 
+Istio
+Linkerd
+DevSecOps
+OWASP Top 10
+Vulnerability Scanning
+Container Security
+MLflow
+Kubeflow
+DVC 
+Data Version Control
+Infrastructure as Code (IaC)
+YAML
+Bash Scripting
+Linux/Unix
+Virtualization
+HTML
+CSS3
+JavaScript (ES6+)
+TypeScript (Frontend)
+React
+Angular
+Vue.js
+Svelte
+Next.js
+Nuxt.js
+Redux
+Redux Toolkit
+Zustand
+Context API
+RxJS
+Tailwind CSS
+Bootstrap
+Material UI
+WebPack
+Vite
+Babel
+NPM 
+Yarn
+UI/UX Principles
+Responsive Design
+Accessibility 
+WCAG
+State Management
+DOM Manipulation
+SASS/LESS
+Web Performance Optimization
+Single Page Application 
+SPA
+Progressive Web App 
+PWA
+Mobile First Development
+Cypress/Playwright
+Git
+GitHub
+GitLab
+Bitbucket
+Jira
+Confluence
+Agile (Scrum, Kanban)
+TDD (Test-Driven Development)
+BDD (Behavior-Driven Development)
+Unit Testing
+JUnit
+Mockito
+Integration Testing
+System Design
+OOPS
+Object-Oriented Programming
+python
+r
+sql
+java
+scala
+matlab
+excel
+pandas
+numpy
+scipy
+sklearn
+scikit-learn
+tensorflow
+keras
+pytorch
+seaborn
+matplotlib
+power bi
+tableau
+data visualization
+data wrangling
+data cleaning
+data preprocessing
+data analysis
+data mining
+data modeling
+predictive modeling
+statistical analysis
+machine learning
+Jarvis
+deep learning
+natural language processing
+nlp
+computer vision
+time series
+regression
+classification
+clustering
+recommendation systems
+anomaly detection
+big data
+hadoop
+spark
+aws
+azure
+gcp
+cloud computing
+docker
+kubernetes
+etl
+pipeline
+airflow
+git
+github
+linux
+bash
+shell scripting
+nosql
+mongodb
+postgresql
+mysql
+api
+rest api
+agile
+scrum
+communication
+teamwork
+collaboration
+leadership
+problem solving
+critical thinking
+decision making
+adaptability
+attention to detail
+self-motivated
+fast learner
+project management
+business acumen
+domain knowledge
+stakeholder management
+presentation skills
+storytelling
+curiosity
+research skills
+model deployment
+model evaluation
+model tuning
+hyperparameter tuning
+cross validation
+confusion matrix
+roc curve
+precision
+recall
+f1 score
+accuracy
+a/b testing
+experimentation
+feature engineering
+feature selection
+dimensionality reduction
+principal component analysis
+pca
+t-sne
+bayesian
+monte carlo
+bootstrapping
