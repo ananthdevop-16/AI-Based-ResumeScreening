@@ -86,7 +86,7 @@ const UploadResume = () => {
       }
 
       // Optional: Clean up the URL after a delay to save memory
-      setTimeout(() => URL.revokeObjectURL(fileURL), 10000);
+      //setTimeout(() => URL.revokeObjectURL(fileURL), 10000);
 
     } catch (error) {
       Swal.fire({

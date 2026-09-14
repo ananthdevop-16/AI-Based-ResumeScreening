@@ -23,7 +23,7 @@ const NavBar = () => {
                     HIRE<span className="brand-accent">LENS</span>
                 </div>
                 </Navbar.Brand>
-                
+              
                 {/* This is the part that was invisible */}
                 <Navbar.Toggle aria-controls="basic-navbar-nav" className="custom-toggler" />
                 
